@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta Vehicular - Plataforma para Filtrar Placas</title>
+    <meta name="description"
+        content="Acceso centralizado, rápido y seguro a trámites, multas y consultas vehiculares oficiales en todo el Perú. SUNARP, SAT, SUTRAN y más.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Symbols+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="navbar" id="navbar">
+        <div class="navbar__container">
+            <a href="#" class="navbar__brand">
+                <img src="images/logo.png" alt="Logo" class="navbar__logo-img">
+                <span class="navbar__title">CONSULTA VEHICULAR</span>
+            </a>
+            <nav class="navbar__nav" id="navMenu">
+                <a href="#gratis" class="navbar__link">Servicios</a>
+                <a href="#multas" class="navbar__link">Multas</a>
+                <a href="#provincias" class="navbar__link">Provincias</a>
+                <a href="#pagados" class="navbar__link navbar__link--whatsapp">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">chat</span>
+                    WhatsApp
+                </a>
+            </nav>
+            <button class="navbar__toggle" id="navToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero__bg"></div>
+        <div class="hero__glow hero__glow--left"></div>
+        <div class="hero__glow hero__glow--right"></div>
+        <div class="hero__content">
+            <span class="hero__badge">🇵🇪 Plataforma Peruana</span>
+            <h1 class="hero__title">PLATAFORMA PARA<br><span class="hero__title--accent">FILTRAR PLACAS</span></h1>
+            <p class="hero__subtitle">Acceso centralizado, rápido y seguro a trámites, multas y consultas vehiculares
+                oficiales en todo el Perú.</p>
+            <div class="hero__actions">
+                <a href="#gratis" class="btn btn--primary">
+                    <span class="material-symbols-outlined">search</span>
+                    Ver Servicios Gratuitos
+                </a>
+                <a href="#pagados" class="btn btn--outline">
+                    Servicios Premium
+                </a>
+            </div>
+            <div class="hero__stats">
+                <div class="hero__stat">
+                    <span class="hero__stat-number">15+</span>
+                    <span class="hero__stat-label">Servicios Gratuitos</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number">10+</span>
+                    <span class="hero__stat-label">Provincias</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number">100%</span>
+                    <span class="hero__stat-label">Fuentes Oficiales</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCESOS GRATUITOS -->
+    <section class="section" id="gratis">
+        <div class="section__container">
+            <div class="section__header">
+                <span class="section__badge">Gratis</span>
+                <h2 class="section__title">ACCESOS GRATUITOS</h2>
+                <p class="section__subtitle">Consultas directas a fuentes oficiales sin costo adicional.</p>
+            </div>
+
+            <!-- Featured cards (top 2) -->
+            <div class="cards-featured">
+                <a href="https://www.gob.pe/358-consultar-los-datos-de-un-vehiculo-consulta-vehicular" target="_blank"
+                    rel="noopener" class="card card--featured card--has-img" data-animate>
+                    <img src="images/consultar_placa.png" alt="Consultar Placa" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">CONSULTAR PLACA</h3>
+                        <span class="card__source">SUNARP</span>
+                        <p class="card__desc">Consulta el estado de propiedad y datos básicos del vehículo por placa.
+                        </p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+                <a href="https://sprl.sunarp.gob.pe/sprl/ingreso" target="_blank" rel="noopener"
+                    class="card card--featured card--has-img" data-animate>
+                    <img src="images/historial_duenos.png" alt="Historial de Dueños" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">HISTORIAL DE DUEÑOS Y DEUDAS</h3>
+                        <span class="card__source">SUNARP - SPRL</span>
+                        <p class="card__desc">Accede al historial completo de propietarios y cargas registrales del
+                            vehículo.</p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+
+            <!-- Grid of service cards -->
+            <div class="cards-grid" id="multas">
+                <a href="https://www.sat.gob.pe/pagosenlinea/" target="_blank" rel="noopener" class="card card--has-img"
+                    data-animate>
+                    <img src="images/sat_multas.png" alt="SAT Multas" class="card__img" loading="lazy">
+                    <h3 class="card__title">SAT MULTAS</h3>
+                    <span class="card__source">Lima</span>
+                </a>
+                <a href="https://conoce-aqui.sunarp.gob.pe/conoce-aqui/inicio" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/duenos_detallado.png" alt="Dueños y Deudas" class="card__img" loading="lazy">
+                    <h3 class="card__title">DUEÑOS Y DEUDAS DETALLADO</h3>
+                    <span class="card__source">Conoce Aquí</span>
+                </a>
+                <a href="https://www.sutran.gob.pe/consultas/record-de-infracciones/record-de-infracciones/"
+                    target="_blank" rel="noopener" class="card card--has-img" data-animate>
+                    <img src="images/sutran_multas.png" alt="SUTRAN Multas" class="card__img" loading="lazy">
+                    <h3 class="card__title">SUTRAN MULTAS</h3>
+                    <span class="card__source">SUTRAN</span>
+                </a>
+                <a href="https://servicios.sbs.gob.pe/reportesoat/BusquedaPlaca" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/sbs_choques.png" alt="SBS Choques" class="card__img" loading="lazy">
+                    <h3 class="card__title">SBS CHOQUES Y SINIESTROS</h3>
+                    <span class="card__source">SBS</span>
+                </a>
+                <a href="https://www.sutran.gob.pe/consultas/record-de-infracciones/verifica-tu-infraccion/"
+                    target="_blank" rel="noopener" class="card card--has-img" data-animate>
+                    <img src="images/verifica_sutran.png" alt="Verifica Multa SUTRAN" class="card__img" loading="lazy">
+                    <h3 class="card__title">VERIFICA MULTA SUTRAN</h3>
+                    <span class="card__source">SUTRAN</span>
+                </a>
+                <a href="https://rec.mtc.gob.pe/Citv/ArConsultaCitv" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/revision_tecnica.png" alt="Revisión Técnica" class="card__img" loading="lazy">
+                    <h3 class="card__title">REVISIÓN TÉCNICA</h3>
+                    <span class="card__source">MTC</span>
+                </a>
+                <a href="https://pagopapeletascallao.pe/" target="_blank" rel="noopener" class="card card--has-img"
+                    data-animate>
+                    <img src="images/muni_callao.png" alt="Municipalidad Callao" class="card__img" loading="lazy">
+                    <h3 class="card__title">MUNICIPALIDAD CALLAO</h3>
+                    <span class="card__source">Papeletas</span>
+                </a>
+                <a href="https://www.apeseg.org.pe/consultas-soat/" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/soat_consulta.png" alt="SOAT Consulta" class="card__img" loading="lazy">
+                    <h3 class="card__title">SOAT CONSULTA</h3>
+                    <span class="card__source">APESEG</span>
+                </a>
+                <a href="https://pasarela.atu.gob.pe/" target="_blank" rel="noopener" class="card card--has-img"
+                    data-animate>
+                    <img src="images/atu_multas.png" alt="ATU Multas" class="card__img" loading="lazy">
+                    <h3 class="card__title">ATU MULTAS</h3>
+                    <span class="card__source">ATU</span>
+                </a>
+                <a href="https://infogas.com.pe/" target="_blank" rel="noopener" class="card card--has-img"
+                    data-animate>
+                    <img src="images/info_gas.png" alt="Info Gas" class="card__img" loading="lazy">
+                    <h3 class="card__title">INFO GAS</h3>
+                    <span class="card__source">Deuda por Placa</span>
+                </a>
+                <a href="https://www.placas.pe/Public/CheckPlateStatus.aspx" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/cambio_placa.png" alt="Cambio de Placa" class="card__img" loading="lazy">
+                    <h3 class="card__title">CAMBIO DE PLACA</h3>
+                    <span class="card__source">Placas.pe</span>
+                </a>
+                <a href="https://fise.minem.gob.pe:23308/consulta-taller/pages/consultaTaller/inicio" target="_blank"
+                    rel="noopener" class="card card--has-img" data-animate>
+                    <img src="images/gas_vehicular.png" alt="Gas Vehicular" class="card__img" loading="lazy">
+                    <h3 class="card__title">CONVERSIÓN GAS VEHICULAR</h3>
+                    <span class="card__source">MINEM/FISE</span>
+                </a>
+                <a href="https://www.sat.gob.pe/VirtualSAT/modulos/Capturas.aspx" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/sat_orden_captura.png" alt="SAT Orden de Captura" class="card__img" loading="lazy">
+                    <h3 class="card__title">SAT ORDEN DE CAPTURA</h3>
+                    <span class="card__source">SAT Lima</span>
+                </a>
+                <a href="https://sigueloplus.sunarp.gob.pe/siguelo/" target="_blank" rel="noopener"
+                    class="card card--has-img" data-animate>
+                    <img src="images/seguimiento_titulos.png" alt="Seguimiento de Títulos" class="card__img"
+                        loading="lazy">
+                    <h3 class="card__title">SEGUIMIENTO DE TÍTULOS</h3>
+                    <span class="card__source">Síguelo - SUNARP</span>
+                </a>
+                <a href="https://aap.org.pe/placas/tipos/ordinarias/oficinas-registrales/" target="_blank"
+                    rel="noopener" class="card card--has-img" data-animate>
+                    <img src="images/oficinas_registrales.png" alt="Oficinas Registrales" class="card__img"
+                        loading="lazy">
+                    <h3 class="card__title">OFICINAS REGISTRALES</h3>
+                    <span class="card__source">AAP</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS PAGADOS VÍA WHATSAPP -->
+    <section class="section section--whatsapp" id="pagados">
+        <div class="section__container">
+            <div class="section__header">
+                <span class="section__badge section__badge--green">Premium</span>
+                <h2 class="section__title">SERVICIOS PAGADOS VÍA WHATSAPP</h2>
+                <p class="section__subtitle">Tramitación inmediata y reportes detallados.</p>
+            </div>
+            <div class="cards-whatsapp">
+                <a href="https://wa.link/31pp6y" target="_blank" rel="noopener"
+                    class="card card--whatsapp card--has-img" data-animate>
+                    <img src="images/whatsapp_filtramos.png" alt="Filtramos tu Placa" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">FILTRAMOS TU PLACA POR TI</h3>
+                        <p class="card__desc">Servicio completo de filtrado y reporte detallado de tu placa vehicular
+                            vía WhatsApp.</p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+                <a href="https://wa.link/inmk5j" target="_blank" rel="noopener"
+                    class="card card--whatsapp card--has-img" data-animate>
+                    <img src="images/whatsapp_tarjeta.png" alt="Tarjeta de Propiedad" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">OBTÉN TU TARJETA DE PROPIEDAD</h3>
+                        <p class="card__desc">Solicita una copia certificada de la tarjeta de propiedad vehicular vía
+                            WhatsApp.</p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+                <a href="https://wa.link/31pp6y" target="_blank" rel="noopener"
+                    class="card card--whatsapp card--has-img" data-animate>
+                    <img src="images/whatsapp_infocorp.png" alt="Reporte Infocorp" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">REPORTE INFOCORP EQUIFAX</h3>
+                        <p class="card__desc">Obtén un reporte completo de historial crediticio para evaluar al
+                            propietario.</p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+                <a href="https://wa.link/t7scr9" target="_blank" rel="noopener"
+                    class="card card--whatsapp card--has-img" data-animate>
+                    <img src="images/whatsapp_ciudad.png" alt="Ciudad de Placa" class="card__img" loading="lazy">
+                    <div class="card__content">
+                        <h3 class="card__title">CONSULTA CIUDAD DE PLACA</h3>
+                        <p class="card__desc">Conoce la ciudad de emisión y registro de cualquier placa vehicular.</p>
+                    </div>
+                    <span class="card__arrow material-symbols-outlined">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONSULTA MULTAS DE PROVINCIAS -->
+    <section class="section section--provincias" id="provincias">
+        <div class="section__container">
+            <div class="section__header">
+                <span class="section__badge section__badge--purple">Regiones</span>
+                <h2 class="section__title">CONSULTA MULTAS DE PROVINCIAS</h2>
+                <p class="section__subtitle">Selecciona tu región para consultar papeletas locales.</p>
+            </div>
+            <div class="cards-provincias">
+                <a href="https://satp.gob.pe/sistema-pagos/pasarela" target="_blank" rel="noopener"
+                    class="card card--provincia card--has-img" data-animate>
+                    <img src="images/prov_piura.png" alt="SAT Piura" class="card__img" loading="lazy">
+                    <span class="card__title">PIURA</span>
+                </a>
+                <a href="https://virtualsatch.satch.gob.pe/virtualsatch/record_infracciones/buscar_placa_"
+                    target="_blank" rel="noopener" class="card card--provincia card--has-img" data-animate>
+                    <img src="images/prov_chiclayo.png" alt="SAT Chiclayo" class="card__img" loading="lazy">
+                    <span class="card__title">CHICLAYO</span>
+                </a>
+                <a href="https://www.munitacna.gob.pe/pagina/sf/servicios/papeletas" target="_blank" rel="noopener"
+                    class="card card--provincia card--has-img" data-animate>
+                    <img src="images/prov_tacna.png" alt="Muni Tacna" class="card__img" loading="lazy">
+                    <span class="card__title">TACNA</span>
+                </a>
+                <a href="http://sathuancayo.fortiddns.com:888/VentanillaVirtual/ConsultaPIT.aspx" target="_blank"
+                    rel="noopener" class="card card--provincia" data-animate>
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span class="card__title">HUANCAYO</span>
+                </a>
+                <a href="https://www.muniarequipa.gob.pe/muni-virtual-4/" target="_blank" rel="noopener"
+                    class="card card--provincia" data-animate>
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span class="card__title">AREQUIPA</span>
+                </a>
+                <a href="https://digital.satt.gob.pe/pagos/account/login" target="_blank" rel="noopener"
+                    class="card card--provincia" data-animate>
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span class="card__title">TRUJILLO</span>
+                </a>
+                <a href="https://pagopapeletascallao.pe/" target="_blank" rel="noopener" class="card card--provincia"
+                    data-animate>
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span class="card__title">CALLAO</span>
+                </a>
+                <a href="#" class="card card--provincia card--provincia-otros" data-animate>
+                    <span class="material-symbols-outlined">map</span>
+                    <span class="card__title">OTRAS REGIONES</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <img src="images/logo.png" alt="Logo" class="footer__logo-img">
+                    <h3>CONSULTA VEHICULAR</h3>
+                    <p>Plataforma informativa independiente. Facilitamos el acceso a datos públicos de instituciones
+                        estatales peruanas.</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4>Accesos Rápidos</h4>
+                        <a href="https://www.gob.pe/358-consultar-los-datos-de-un-vehiculo-consulta-vehicular"
+                            target="_blank">Consulta SUNARP</a>
+                        <a href="https://www.sat.gob.pe/pagosenlinea/" target="_blank">Multas SAT</a>
+                        <a href="https://www.apeseg.org.pe/consultas-soat/" target="_blank">SOAT Electrónico</a>
+                        <a href="https://sprl.sunarp.gob.pe/sprl/ingreso" target="_blank">Gravámenes</a>
+                    </div>
+                    <div class="footer__col">
+                        <h4>Soporte</h4>
+                        <a href="https://wa.link/31pp6y" target="_blank">Contacto WhatsApp</a>
+                        <a href="#">Preguntas Frecuentes</a>
+                        <a href="#">Términos y Condiciones</a>
+                        <a href="#">Privacidad</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 CONSULTA VEHICULAR PERÚ. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
